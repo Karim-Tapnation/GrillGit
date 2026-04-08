@@ -1,0 +1,65 @@
+{
+  "ignores": [
+    "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs",
+    "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics.cs",
+    "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics2D.cs",
+    "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs",
+    "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs",
+    "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs"
+  ],
+  "groups": [
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/Core/EventSystem/IGameEventListener.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/Core/Singleton/AbstractSingleton.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/Runner/PlayableSettings.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/Runner/Scripts/EndCardController.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/InteractiveEndCardBuilder/Scripts/ExampleEndCardCallScript.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Scripts/GameManager.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Scripts/Food.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Scripts/GrillPlacement.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/InteractiveEndCardBuilder/Scripts/EndCardClickableOptionsType.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/InteractiveEndCardBuilder/Scripts/ButtonAnimationType.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/InteractiveEndCardBuilder/Scripts/EndCardPortraitAnimationType.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/InteractiveEndCardBuilder/Scripts/EndCardLandscapeAnimationType.cs",
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/InteractiveEndCardBuilder/Scripts/ScreenOrientationType.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/End Card Controller/InteractiveEndCardBuilder/Scripts/EndCardSetScale.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleEPOOutline.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModulePhysics2D.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUnityVersion.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Desktop/Game/PlayableAds/Grill/Grill/LunaTemp/stage3/processed-scripts/Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUtils.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Downloads/7.1.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Downloads/7.1.0/pipeline/templates/LunaCompiler/Scripts/Sources/OtherDummyScript.cs"
+    ],
+    [
+      "C:/Users/Mega-PC/Downloads/7.1.0/pipeline/templates/LunaCompiler/Scripts/obj/Debug/.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+    ]
+  ]
+}
