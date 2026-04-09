@@ -35,7 +35,7 @@ public class GrillPlacement : MonoBehaviour
     }
     public bool IsVisibleFromCamera( Camera cam)
     {
-        if (transform.position.y >= -4 && transform.position.y <= 4)
+        if (transform.position.y >= -5 && transform.position.y <= 5)
             return true;
         else
             return false;
